@@ -1,0 +1,17 @@
+# --- Secrets / environment ---
+config/config.php
+.env
+
+# --- Runtime output ---
+logs/*.log
+!logs/.gitkeep
+
+# --- Database dumps (backups are kept outside the repo) ---
+backups/
+*.sql.gz
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
